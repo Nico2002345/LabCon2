@@ -1,0 +1,18 @@
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">Chat Intents Nicolas Calvo</string>
+
+    <!-- Botones MainActivity -->
+    <string name="btn_cliente">Entrar como Cliente</string>
+    <string name="btn_empleado">Entrar como Empleado</string>
+
+    <!-- ClienteActivity -->
+    <string name="historial_cliente">Historial Cliente:\n</string>
+    <string name="hint_mensaje_cliente">Escribe mensaje...</string>
+    <string name="btn_enviar_cliente">Enviar al empleado</string>
+
+    <!-- EmpleadoActivity -->
+    <string name="historial_empleado">Historial Empleado:\n</string>
+    <string name="hint_mensaje_empleado">Escribe respuesta...</string>
+    <string name="btn_enviar_empleado">Enviar al cliente</string>
+</resources>

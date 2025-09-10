@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Historial de chat -->
+    <TextView
+        android:id="@+id/tvHistorialEmpleado"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#DDF3DD"
+        android:padding="8dp"
+        android:text="Historial Empleado:\n"
+        android:textSize="16sp"
+        android:scrollbars="vertical" />
+
+    <!-- Escribir respuesta -->
+    <EditText
+        android:id="@+id/etMensajeEmpleado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Escribe respuesta..." />
+
+    <!-- Botón enviar -->
+    <Button
+        android:id="@+id/btnEnviarEmpleado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enviar al cliente"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
